@@ -14,3 +14,7 @@ def get_puzzle_input_lines(rstrip=True):
         else:
             output.append(line)
     return output
+
+def parse_puzzle_input(function):
+    lines = get_puzzle_input_lines()
+    return list(map(function, lines))
