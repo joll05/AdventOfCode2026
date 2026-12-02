@@ -1,0 +1,16 @@
+import fileinput
+
+def get_raw_puzzle_input():
+    puzzle_input = ""
+    for line in fileinput.input():
+        puzzle_input += line
+    return puzzle_input
+
+def get_puzzle_input_lines(rstrip=True):
+    output = []
+    for line in fileinput.input():
+        if rstrip:
+            output.append(line.rstrip())
+        else:
+            output.append(line)
+    return output
