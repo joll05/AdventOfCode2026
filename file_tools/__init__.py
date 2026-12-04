@@ -18,3 +18,8 @@ def get_puzzle_input_lines(rstrip=True):
 def parse_puzzle_input(function):
     lines = get_puzzle_input_lines()
     return list(map(function, lines))
+
+def get_puzzle_input_grid():
+    grid_list = parse_puzzle_input(lambda line: list(line))
+    size = (len(grid_list[0]), len(grid_list))
+    return (grid_list, size)
