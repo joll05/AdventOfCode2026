@@ -129,7 +129,6 @@ def part2(buttons: list[Button]):
     new_values = {0}
 
     while len(new_values) > 0:
-        print(len(possible_values), new_values)
         new_new_values = set() # I am great at variable names
 
         for value in new_values:
@@ -142,8 +141,6 @@ def part2(buttons: list[Button]):
         new_values = new_new_values
 
     print(f"Part 2: {sum(possible_values)}")
-
-
 
 def main():
     buttons = parse_buttons()
